@@ -128,7 +128,7 @@ tanggal berbeda pada transactions) — sudah diverifikasi manual lewat `curl`.
 ## Increment ↔ minggu RPS
 
 Setiap commit git dilabeli `increment N` dan berkorespondensi dengan minggu RPS di
-`RTI254007 Pemrograman Web Lanjut SIB - RPS.tex`. Ini adalah artefak yang didemonstrasikan
+`Pemrograman Web Lanjut - RPS.tex`. Ini adalah artefak yang didemonstrasikan
 dosen tiap minggu di kelas. Tabel di bawah ini diindeks per-increment; untuk pandangan
 per-minggu (memastikan setiap pertemuan 1–16 punya baris eksplisit, termasuk minggu PBL yang
 memang tidak punya increment langsung), lihat bagian 7 di `../docs/RPS-PWL-alignment-matrix.md`.
